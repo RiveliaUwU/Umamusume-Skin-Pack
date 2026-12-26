@@ -1,8 +1,8 @@
 # Umamusume Skin Pack for SPT 5.0
 
-This repository contains the server registration code and configuration for Rivalia’s **1.3.1 server pack**. It is intended for code review and reproducible builds. The source ZIP alone cannot install the skins.
+This repository contains the server registration code and configuration for Rivalia’s **1.3.2 server pack**. It is intended for code review and reproducible builds. The source ZIP alone cannot install the skins.
 
-The pack registers 10 heads for BEAR and USEC and 20 outfits through WTT CommonLib. Each top selects a pair of first-person gloves. Ragman offers tops and bottoms at loyalty level 1 for 150 roubles each.
+The pack registers 10 heads for BEAR and USEC and 20 outfits through WTT CommonLib. Each top selects first-person arms and hands. Ragman offers tops and bottoms at loyalty level 1 for 150 roubles each.
 
 **Roster**  
 Oguri Cap, Agnes Tachyon, Daiwa Scarlet, Hishi Amazon, Narita Brian, Symboli Rudolf, Tamamo Cross, T.M. Opera O, Tokai Teio and Inari One.
@@ -23,15 +23,15 @@ python3 build.py
 python3 verify.py
 ```
 
-The build produces `dist/ModUmamusumeSkin/ModUmamusumeSkin.dll`. The verification script rebuilds it and checks the SHA-256 digest, character IDs and manifest references. To compare it directly with an existing 1.3.1 player archive, supply its path.
+The build produces `dist/ModUmamusumeSkin/ModUmamusumeSkin.dll`. The verification script rebuilds it and checks the SHA-256 digest, character IDs and manifest references. To compare it directly with an existing 1.3.2 player archive, supply its path.
 
 ```powershell
-py -3 verify.py "C:\Downloads\ModUmamusumeSkin-SPT5-1.3.1.zip"
+py -3 verify.py "C:\Downloads\ModUmamusumeSkin-SPT5-1.3.2.zip"
 ```
 
 Expected DLL SHA-256
 ```text
-4d547a5c116851f0b125b384fbc8f6ec855ba7622ec9e7a65f37365128f3f3eb
+a53ae2ae5cdc4f13274d0eee50bb27d49ca39efbb9ba18eae663af277d4393ba
 ```
 
 ## How registration works
@@ -44,9 +44,9 @@ At startup, the server resolves WTT CommonLib through dependency injection. The 
 | --- | --- |
 | GUID | `rivalia.umamusumeskin` |
 | Author | Rivalia |
-| Pack version | 1.3.1 |
-| Runtime mod version | `1.3.1` |
-| Assembly version | `1.3.1.0` |
+| Pack version | 1.3.2 |
+| Runtime mod version | `1.3.2` |
+| Assembly version | `1.3.2.0` |
 | SPT version range | `~5.0.0` |
 | WTT dependency | `com.wtt.commonlib` version 4.x |
 | Code license | `MIT` |
@@ -57,7 +57,7 @@ The project file supplies the version and wraps the Python build for MSBuild. Th
 
 Copy the contents of `config/` beside the built DLL for a local development install. Supply the 40 authorized Unity bundles at the relative paths listed in `bundles.json`, under a sibling `bundles/` directory. Place the resulting mod folder in `SPT_Runtime/user/mods/` with a compatible WTT CommonLib installation.
 
-The repository does not include game libraries, character meshes, textures, the hand reference model, Unity bundles or their conversion pipeline. Building the DLL does not regenerate those files.
+The repository does not include game libraries, character meshes, textures, the hand reference model, Unity bundles or their original conversion pipeline. Building the DLL does not regenerate those files.
 
 ## License and credits
 
