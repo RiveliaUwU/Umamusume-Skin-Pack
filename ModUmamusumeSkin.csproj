@@ -1,0 +1,10 @@
+<Project DefaultTargets="Build">
+  <!-- MSBuild entry point for the Python IL generator. No C# compiler required. -->
+  <PropertyGroup>
+    <Version>1.3.0</Version>
+    <PythonExe Condition="'$(PythonExe)' == ''">python</PythonExe>
+  </PropertyGroup>
+  <Target Name="Build">
+    <Exec Command="&quot;$(PythonExe)&quot; -I &quot;$(MSBuildProjectDirectory)/build.py&quot;" />
+  </Target>
+</Project>
