@@ -1,4 +1,4 @@
-"""Rebuild and verify the 1.3.2 server pack, optionally against a local ZIP."""
+"""Rebuild and verify the 1.3.5 server pack, optionally against a local ZIP."""
 import argparse
 import hashlib
 import json

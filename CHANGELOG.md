@@ -1,11 +1,10 @@
-## Umamusume Skin Pack 1.3.2 — test / SPT 5.0
-
-- Replaced shared first-person tactical gloves with the hands and textures from nine third-person outfits. Costume-specific gloves and accessories remain. Inari One's wide cuffs are narrower in first person.
-- Agnes Tachyon uses her existing first-person sleeve cut with Oguri Cap's hand meshes. Her full third-person sleeves remain unchanged.
-- Smoothed finger joint weights on Tamamo Cross and Narita Brian in both views. Waist seams checked at coincident vertices only. No waist geometry changed.
-- All existing IDs, prices and dependencies preserved. Offline checks only. Please test aiming, reloading, healing and crouching in game. Weapon grip, wrist gaps, sleeves and armor clipping may still require adjustments.
-
+## Umamusume Skin Pack 1.3.5 — SPT 5.0 test
+First-person left thumb: rounded outline, gradual bend towards the grip, softened thumb-to-palm transition and joint weights. Right hand, other fingers, outfits and textures preserved. Offline checks only. Check accessory clearance, reload and healing animations in game.
+ 
 ### Installation
+
+
+
 
 1. Close SPT and back up your profile. Move any previous ModUmamusumeSkin folder outside the game.
 2. Install WTT CommonLib 4.x compatible with SPT 5.0.x.

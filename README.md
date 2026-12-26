@@ -1,6 +1,6 @@
 # Umamusume Skin Pack for SPT 5.0
 
-This repository contains the server registration code and configuration for Rivalia’s **1.3.2 server pack**. It is intended for code review and reproducible builds. The source ZIP alone cannot install the skins.
+This repository contains the server registration code and configuration for Rivalia’s **1.3.5 server pack**. It is intended for code review and reproducible builds. The source ZIP alone cannot install the skins.
 
 The pack registers 10 heads for BEAR and USEC and 20 outfits through WTT CommonLib. Each top selects first-person arms and hands. Ragman offers tops and bottoms at loyalty level 1 for 150 roubles each.
 
@@ -23,15 +23,15 @@ python3 build.py
 python3 verify.py
 ```
 
-The build produces `dist/ModUmamusumeSkin/ModUmamusumeSkin.dll`. The verification script rebuilds it and checks the SHA-256 digest, character IDs and manifest references. To compare it directly with an existing 1.3.2 player archive, supply its path.
+The build produces `dist/ModUmamusumeSkin/ModUmamusumeSkin.dll`. The verification script rebuilds it and checks the SHA-256 digest, character IDs and manifest references. To compare it directly with an existing 1.3.5 player archive, supply its path.
 
 ```powershell
-py -3 verify.py "C:\Downloads\ModUmamusumeSkin-SPT5-1.3.2.zip"
+py -3 verify.py "C:\Downloads\ModUmamusumeSkin-SPT5-1.3.5.zip"
 ```
 
 Expected DLL SHA-256
 ```text
-a53ae2ae5cdc4f13274d0eee50bb27d49ca39efbb9ba18eae663af277d4393ba
+d46a97977267bd01a9e5bd606cc62d064eebc2d62e59bff182dc655e6adbe9c8
 ```
 
 ## How registration works
@@ -44,9 +44,9 @@ At startup, the server resolves WTT CommonLib through dependency injection. The 
 | --- | --- |
 | GUID | `rivalia.umamusumeskin` |
 | Author | Rivalia |
-| Pack version | 1.3.2 |
-| Runtime mod version | `1.3.2` |
-| Assembly version | `1.3.2.0` |
+| Pack version | 1.3.5 |
+| Runtime mod version | `1.3.5` |
+| Assembly version | `1.3.5.0` |
 | SPT version range | `~5.0.0` |
 | WTT dependency | `com.wtt.commonlib` version 4.x |
 | Code license | `MIT` |

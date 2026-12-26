@@ -1,0 +1,1 @@
+Extract the 1.3.2 pack to sk132/SPT_Runtime in a new working directory. With UnityPy 1.25.4, scipy and numpy, run finger133.py then test133.py from that directory. The sk133 folder contains updated bundles. Put the rebuilt 1.3.3 DLL and release notes beside the bundles folder. The test only checks synthetic joint rotations, not live SPT.

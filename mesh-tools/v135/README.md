@@ -1,0 +1,1 @@
+Extract the 1.3.4 pack to sk134/SPT_Runtime in a new working directory. With UnityPy 1.25.4, scipy and numpy, run grip135.py then test135.py, compare135.py and flex135.py from that directory. The sk135 folder contains updated bundles. Put the rebuilt 1.3.5 DLL and release notes beside the bundles folder. The test only checks synthetic joint rotations, not live SPT.
