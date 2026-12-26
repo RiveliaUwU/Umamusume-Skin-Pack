@@ -1,0 +1,164 @@
+{
+  "manifest": [
+    {
+      "key": "oguricap/heads/oguricap_head.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "oguricap/clothing/oguricap_upper.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "oguricap/clothing/oguricap_lower.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "oguricap/clothing/oguricap_hand.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "agnestachyon/heads/agnestachyon_head.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "agnestachyon/clothing/agnestachyon_upper.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "agnestachyon/clothing/agnestachyon_lower.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "agnestachyon/clothing/agnestachyon_hand.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "daiwascarlet/heads/daiwascarlet_head.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "daiwascarlet/clothing/daiwascarlet_upper.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "daiwascarlet/clothing/daiwascarlet_lower.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "daiwascarlet/clothing/daiwascarlet_hand.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "hishiamazon/heads/hishiamazon_head.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "hishiamazon/clothing/hishiamazon_upper.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "hishiamazon/clothing/hishiamazon_lower.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "hishiamazon/clothing/hishiamazon_hand.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "naritabrian/heads/naritabrian_head.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "naritabrian/clothing/naritabrian_upper.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "naritabrian/clothing/naritabrian_lower.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "naritabrian/clothing/naritabrian_hand.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "symbolirudolf/heads/symbolirudolf_head.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "symbolirudolf/clothing/symbolirudolf_upper.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "symbolirudolf/clothing/symbolirudolf_lower.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "symbolirudolf/clothing/symbolirudolf_hand.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "tamamocross/heads/tamamocross_head.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "tamamocross/clothing/tamamocross_upper.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "tamamocross/clothing/tamamocross_lower.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "tamamocross/clothing/tamamocross_hand.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "tmoperao/heads/tmoperao_head.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "tmoperao/clothing/tmoperao_upper.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "tmoperao/clothing/tmoperao_lower.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "tmoperao/clothing/tmoperao_hand.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "tokaiteio/heads/tokaiteio_head.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "tokaiteio/clothing/tokaiteio_upper.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "tokaiteio/clothing/tokaiteio_lower.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "tokaiteio/clothing/tokaiteio_hand.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "inarione/heads/inarione_head.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "inarione/clothing/inarione_upper.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "inarione/clothing/inarione_lower.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "inarione/clothing/inarione_hand.bundle",
+      "dependencyKeys": []
+    }
+  ]
+}
