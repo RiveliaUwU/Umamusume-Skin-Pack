@@ -159,6 +159,38 @@
     {
       "key": "inarione/clothing/inarione_hand.bundle",
       "dependencyKeys": []
+    },
+    {
+      "key": "goldship/heads/goldship_head.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "goldship/clothing/goldship_upper.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "goldship/clothing/goldship_lower.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "goldship/clothing/goldship_hand.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "staygold/heads/staygold_head.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "staygold/clothing/staygold_upper.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "staygold/clothing/staygold_lower.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "staygold/clothing/staygold_hand.bundle",
+      "dependencyKeys": []
     }
   ]
 }

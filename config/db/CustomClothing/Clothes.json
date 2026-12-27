@@ -518,5 +518,109 @@
     "price": 150,
     "questRequirements": [],
     "achievementRequirements": []
+  },
+  {
+    "type": "top",
+    "suiteId": "59764e2b2cc0aa6f324733f4",
+    "outfitId": "f19b9928821539fa8ca3a0ad",
+    "topId": "8fa4df91768ba468e0d33f6c",
+    "handsId": "063d022fbfea727b717b9fce",
+    "locales": {
+      "en": {
+        "name": "Gold Ship - Top",
+        "description": "Gold Ship upper body and hands"
+      },
+      "fr": {
+        "name": "Gold Ship - Torse",
+        "description": "Torse et mains Gold Ship"
+      }
+    },
+    "topBundlePath": "goldship/clothing/goldship_upper.bundle",
+    "handsBundlePath": "goldship/clothing/goldship_hand.bundle",
+    "traderId": "RAGMAN",
+    "loyaltyLevel": 1,
+    "profileLevel": 1,
+    "standing": 0,
+    "currencyId": "5449016a4bdc2d6f028b456f",
+    "price": 150,
+    "questRequirements": [],
+    "achievementRequirements": []
+  },
+  {
+    "type": "bottom",
+    "suiteId": "885a11f9fb8872f6e2c7f8d6",
+    "outfitId": "97324c02cf6f41405c252611",
+    "bottomId": "98b729a9a2df2242334f329f",
+    "locales": {
+      "en": {
+        "name": "Gold Ship - Bottom",
+        "description": "Gold Ship lower body"
+      },
+      "fr": {
+        "name": "Gold Ship - Jambes",
+        "description": "Jambes Gold Ship"
+      }
+    },
+    "bottomBundlePath": "goldship/clothing/goldship_lower.bundle",
+    "traderId": "RAGMAN",
+    "loyaltyLevel": 1,
+    "profileLevel": 1,
+    "standing": 0,
+    "currencyId": "5449016a4bdc2d6f028b456f",
+    "price": 150,
+    "questRequirements": [],
+    "achievementRequirements": []
+  },
+  {
+    "type": "top",
+    "suiteId": "143f70235b0d3a40b5629f06",
+    "outfitId": "23a92c8d2359103bb02524b9",
+    "topId": "108663654f8cacb3d79d8454",
+    "handsId": "bda265fa9232470b5f157a2d",
+    "locales": {
+      "en": {
+        "name": "Stay Gold - Top",
+        "description": "Stay Gold upper body and hands"
+      },
+      "fr": {
+        "name": "Stay Gold - Torse",
+        "description": "Torse et mains Stay Gold"
+      }
+    },
+    "topBundlePath": "staygold/clothing/staygold_upper.bundle",
+    "handsBundlePath": "staygold/clothing/staygold_hand.bundle",
+    "traderId": "RAGMAN",
+    "loyaltyLevel": 1,
+    "profileLevel": 1,
+    "standing": 0,
+    "currencyId": "5449016a4bdc2d6f028b456f",
+    "price": 150,
+    "questRequirements": [],
+    "achievementRequirements": []
+  },
+  {
+    "type": "bottom",
+    "suiteId": "6233f288cf63a4215254cb71",
+    "outfitId": "063e2681166138d678f1548d",
+    "bottomId": "63a061b70d9c8e98db180c9c",
+    "locales": {
+      "en": {
+        "name": "Stay Gold - Bottom",
+        "description": "Stay Gold lower body"
+      },
+      "fr": {
+        "name": "Stay Gold - Jambes",
+        "description": "Jambes Stay Gold"
+      }
+    },
+    "bottomBundlePath": "staygold/clothing/staygold_lower.bundle",
+    "traderId": "RAGMAN",
+    "loyaltyLevel": 1,
+    "profileLevel": 1,
+    "standing": 0,
+    "currencyId": "5449016a4bdc2d6f028b456f",
+    "price": 150,
+    "questRequirements": [],
+    "achievementRequirements": []
   }
 ]

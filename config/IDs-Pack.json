@@ -98,5 +98,25 @@
     "bottomoutfit": "4d4711cdcb6e9c8d7dc698c3",
     "bottom": "32c2c76f03754f54f151ac07",
     "head": "ecf19b0014e40f3e6a608097"
+  },
+  "goldship": {
+    "topsuite": "59764e2b2cc0aa6f324733f4",
+    "topoutfit": "f19b9928821539fa8ca3a0ad",
+    "top": "8fa4df91768ba468e0d33f6c",
+    "hands": "063d022fbfea727b717b9fce",
+    "bottomsuite": "885a11f9fb8872f6e2c7f8d6",
+    "bottomoutfit": "97324c02cf6f41405c252611",
+    "bottom": "98b729a9a2df2242334f329f",
+    "head": "0875e2157bb9c70ce7d53c4d"
+  },
+  "staygold": {
+    "topsuite": "143f70235b0d3a40b5629f06",
+    "topoutfit": "23a92c8d2359103bb02524b9",
+    "top": "108663654f8cacb3d79d8454",
+    "hands": "bda265fa9232470b5f157a2d",
+    "bottomsuite": "6233f288cf63a4215254cb71",
+    "bottomoutfit": "063e2681166138d678f1548d",
+    "bottom": "63a061b70d9c8e98db180c9c",
+    "head": "3a0ebb58e92ce2da44e392a6"
   }
 }

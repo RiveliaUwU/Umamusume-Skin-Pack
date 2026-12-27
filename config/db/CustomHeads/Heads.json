@@ -118,5 +118,29 @@
       "en": "Inari One - Head",
       "fr": "Inari One - Tête"
     }
+  },
+  "0875e2157bb9c70ce7d53c4d": {
+    "path": "goldship/heads/goldship_head.bundle",
+    "addHeadToPlayer": true,
+    "side": [
+      "Bear",
+      "Usec"
+    ],
+    "locales": {
+      "en": "Gold Ship - Head",
+      "fr": "Gold Ship - Tête"
+    }
+  },
+  "3a0ebb58e92ce2da44e392a6": {
+    "path": "staygold/heads/staygold_head.bundle",
+    "addHeadToPlayer": true,
+    "side": [
+      "Bear",
+      "Usec"
+    ],
+    "locales": {
+      "en": "Stay Gold - Head",
+      "fr": "Stay Gold - Tête"
+    }
   }
 }

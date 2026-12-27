@@ -34,10 +34,10 @@ def main():
     clothes = read_config("db/CustomClothing/Clothes.json")
     manifest = read_config("bundles.json")["manifest"]
     paths = {item["key"] for item in manifest}
-    require(len(ids) == len(heads) == 10 and len(clothes) == 20, "Roster mismatch")
-    require(len({i for c in ids.values() for i in c.values()}) == 80, "ID collision")
+    require(len(ids) == len(heads) == 12 and len(clothes) == 24, "Roster mismatch")
+    require(len({i for c in ids.values() for i in c.values()}) == 96, "ID collision")
     require(read_config("IDs.json") == ids["oguricap"], "Oguri IDs changed")
-    require(len(manifest) == len(paths) == 40, "Invalid manifest")
+    require(len(manifest) == len(paths) == 48, "Invalid manifest")
     refs = {h["path"] for h in heads.values()}
     for slug, char in ids.items():
         require(heads[char["head"]]["path"] == f"{slug}/heads/{slug}_head.bundle", slug)
@@ -52,7 +52,7 @@ def main():
                 require(row["handsId"] == char["hands"], slug)
                 refs.add(row["handsBundlePath"])
     require(refs == paths, "Configuration and manifest disagree")
-    print("Verified DLL checksum, 10 characters, 80 IDs and 40 bundle paths.")
+    print("Verified DLL checksum, 12 characters, 96 IDs and 48 bundle paths.")
     if args.archive:
         with zipfile.ZipFile(args.archive) as archive:
             prefix = "SPT_Runtime/user/mods/ModUmamusumeSkin/"
