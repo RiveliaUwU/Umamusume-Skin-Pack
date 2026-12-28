@@ -13,3 +13,4 @@ New model sources supplied for adaptation in 1.3.4
 
 - umamusume-gold-ship-race.zip — 1007_Gold Ship.fbx
 - umamusume-stay-gold-race.zip — Stay Gold Race Sunlit Outsider.fbx
+The voice banks are Japanese game recordings supplied with the project. They are excluded from the MIT code license. Verify permission before publishing the audio.

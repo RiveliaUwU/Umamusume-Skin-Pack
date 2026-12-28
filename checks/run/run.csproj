@@ -1,0 +1,2 @@
+<Project Sdk="Microsoft.NET.Sdk"><PropertyGroup><TargetFramework>net10.0</TargetFramework><OutputType>Exe</OutputType><NuGetAudit>false</NuGetAudit></PropertyGroup>
+<ItemGroup><PackageReference Include="HarmonyX" Version="2.16.1"/><ProjectReference Include="../audio/audio.csproj"/><Reference Include="../../voices/refs/BepInEx.Core.dll;../../voices/refs/BepInEx.Unity.IL2CPP.dll"/><Compile Include="../../voices/*.cs"/></ItemGroup></Project>

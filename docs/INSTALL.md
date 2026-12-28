@@ -1,21 +1,22 @@
-# Umamusume Skin Pack 1.3.5 • SPT 5.0.x • Test
- 
-Correction FPS de Gold Ship et Stay Gold uniquement. Pouce gauche raccourci et réaligné, transition plus progressive avec la paume et ajustement de la prise. Les manches, la main droite et les dix autres personnages sont inchangés. Validation hors jeu uniquement.
+Umamusume Skin Pack 1.4.2 • SPT 5.0.x • version de test
 
-Gold Ship et Stay Gold rejoignent les dix personnages du pack 1.3.3. Leurs têtes sont disponibles pour BEAR et USEC. Chez Ragman, ouvre Services et choisis le haut et le bas assortis, à 150 ₽ la pièce dès le niveau de fidélité 1. Le haut active les bras et les mains du personnage en vue FPS. Les gants et les accessoires font partie des tenues de course d’origine. Ce pack ne contient ni voix ni bots.
+Les 12 personnages, dont Oguri Cap corrigée, sont ceux de la 1.4.1.
+Les 11 voix sont intégrées. Le Skin Pack fonctionne sans Uma Elite Bosses.
+WTT CommonLib 4.x et BepInEx IL2CPP pour SPT 5 restent nécessaires.
 
-Les deux nouveaux modèles utilisent le squelette SPT. Les doigts suivent les articulations de la main. La main gauche est rapprochée de 3 mm vers la prise en vue FPS, avec une transition progressive au poignet. Les dix anciens personnages gardent leurs identifiants et leurs modèles.
+Ferme le jeu, le lanceur et le serveur. Sauvegarde le profil. Déplace hors du jeu les anciens dossiers suivants s’ils existent.
+- BepInEx/plugins/UmaDualRig
+- SPT_Runtime/user/mods/ModUmamusumeSkin
+- BepInEx/plugins/UmaVoices
+- SPT_Runtime/user/mods/UmaVoiceMenu
 
-Ferme le jeu, le lanceur et le serveur. Sauvegarde ton profil. Déplace l'ancien dossier ModUmamusumeSkin hors de SPT. Conserve WTT CommonLib 4.x et extrais SPT_Runtime à la racine du jeu. Relance le serveur et le jeu. Vide le cache du lanceur si nécessaire.
+Extrais les deux dossiers BepInEx et SPT_Runtime à la racine du jeu.
+Aucune installation du module vocal 0.2.0 séparé n’est nécessaire.
+Dans le choix habituel de voix du PMC, sélectionne UMA - Nom et valide.
+Le choix BEAR ou USEC est indépendant de la tête. Stay Gold n’a pas de voix dédiée.
+Choisis une voix native pour retrouver la voix du jeu. Avant de désinstaller le pack, reviens à une voix, une tête et des vêtements du jeu.
 
-Tests hors jeu uniquement. Vérifie la visée, le rechargement, les soins, les cheveux et le manteau en mouvement. Pour revenir à la version précédente, restaure le dossier et le profil sauvegardés ensemble.
-
-## English
- 
-Gold Ship and Stay Gold now have a shorter, realigned left thumb and revised grip in first-person view. Sleeves, right hands and the other ten characters remain unchanged.
-
-Gold Ship and Stay Gold join the original ten characters. Select a head for BEAR or USEC and get each matching top and bottom from Ragman's Services at loyalty level 1 for 150 ₽ per piece. Tops select the first-person arms automatically. No voices or bots included.
-
-Close the game, launcher and server. Back up your profile. Move the old ModUmamusumeSkin folder outside the game directory. Install WTT CommonLib 4.x for SPT 5.0.x. Extract SPT_Runtime into the game root. Restart SPT and clear the launcher cache if needed. Offline checks only. Check aiming, reloading, healing, hair and coat movement in game.
-
-Pack and integration by Rivalia. Umamusume by Cygames. Escape from Tarkov by Battlestate Games. Thanks to SPT and WTT CommonLib contributors. See THIRD_PARTY.md before redistribution.
+La préécoute du menu peut utiliser la voix native. Vérifie une phrase en raid.
+F9 en raid fait défiler les extraits. Dans F12 avec un gestionnaire, le volume et l’activation sont désormais sous Umamusume Skin Pack. Les anciens réglages du module vocal ne sont pas repris automatiquement.
+Les répliques japonaises sont classées par durée et situation. Elles ne traduisent pas toujours les ordres. Les respirations restent natives.
+Tests hors jeu uniquement. Vérifie la console du serveur (Registered 11 PMC voices) et BepInEx/LogOutput.log (Loaded 11 voices, Matched, Playing).

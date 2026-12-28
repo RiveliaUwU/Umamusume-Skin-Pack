@@ -1,0 +1,4 @@
+<Project Sdk="Microsoft.NET.Sdk">
+<PropertyGroup><AssemblyName>UnityEngine.CoreModule</AssemblyName><AssemblyVersion>0.0.0.0</AssemblyVersion><TargetFramework>netstandard2.1</TargetFramework><LangVersion>latest</LangVersion><NuGetAudit>false</NuGetAudit></PropertyGroup>
+<ItemGroup><Compile Remove="BepInEx*.cs"/></ItemGroup>
+</Project>

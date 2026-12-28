@@ -1,0 +1,4 @@
+<Project Sdk="Microsoft.NET.Sdk">
+<PropertyGroup><TargetFramework>netstandard2.1</TargetFramework><Version>1.4.2</Version><LangVersion>latest</LangVersion><NuGetAudit>false</NuGetAudit></PropertyGroup>
+<ItemGroup><Compile Include="../voices/*.cs"/><Reference Include="../voices/refs/BepInEx.Core.dll;../voices/refs/BepInEx.Unity.IL2CPP.dll"/><ProjectReference Include="../unity/Unity.csproj"/></ItemGroup>
+</Project>

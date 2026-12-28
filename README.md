@@ -1,45 +1,19 @@
-# Umamusume Skin Pack 1.3.5
+# Umamusume Skin Pack 1.4.2 (SPT 5)
 
-SPT 5.0.x cosmetic mod by Rivalia. The mod registers 12 heads for BEAR and USEC and 24 clothing options through WTT CommonLib 4.x. Ragman offers tops and bottoms at loyalty level 1 for 150 roubles each. Equipping a top selects its first-person arms.
+Use the .NET 10 SDK. The server and client each have a single mod identity, rivalia.umamusumeskin. The contracts and refs directories are for compilation and tests only. Never copy their contents into the game. Install WTT CommonLib 4.x separately.
 
-**Mod GUID** `rivalia.umamusumeskin`
+## Build and test
 
-## Roster
-
-Oguri Cap, Agnes Tachyon, Daiwa Scarlet, Hishi Amazon, Narita Brian, Symboli Rudolf, Tamamo Cross, T.M. Opera O, Tokai Teio, Inari One, Gold Ship and Stay Gold.
-
-## Build and verification
-
-Run these commands from the repository root with Python 3.10 or later. On Windows, replace `python3` with `py -3`. Only the standard library is needed for the server build.
+Run from the root of this source tree. Put a copy of the 1.4.2 release in staging to supply the 48 character bundles and 11 voice banks. Alternatively use the 1.4.1 release, remove the previous client DLL, and run python3 voices/pack.py "Umamusume Skin pack.zip" staging with the original numeric-directory WAV archive. The source archive excludes third-party character and voice assets.
 
 ```sh
-python3 build.py
-python3 verify.py
+dotnet build server/ModUmamusumeSkin.csproj -c Release
+dotnet build src/UmaDualRig.csproj -c Release
+dotnet run --project checks/server
+dotnet run --project test
+dotnet run --project checks/run -- staging/BepInEx/plugins/UmaDualRig/Voices
+cp server/bin/Release/net10.0/ModUmamusumeSkin.dll staging/SPT_Runtime/user/mods/ModUmamusumeSkin/
+cp src/bin/Release/netstandard2.1/UmaDualRig.dll staging/BepInEx/plugins/UmaDualRig/
 ```
 
-The output is `dist/ModUmamusumeSkin/ModUmamusumeSkin.dll`. The verifier rebuilds the DLL, compares its SHA-256 with SHA256SUMS and checks character IDs, outfits and bundle paths. To compare against a player archive, run the following command.
-
-```sh
-python3 verify.py UmaSkin-SPT5-1.3.5-Test.zip
-```
-
-## Source layout
-
-- `build.py` generates the managed .NET assembly directly in Python. It defines the metadata tables, IL instructions, server entry point and registration calls. The project file supplies the version and wraps the Python command for MSBuild.
-- `config/` contains the IDs, bundle manifest, head definitions and clothing registrations in English and French.
-- [Mesh tools](mesh-tools/README.md) contains the offline conversion and adjustment scripts for Gold Ship and Stay Gold.
-- [Installation](docs/INSTALL.md) covers the separate playable package.
-
-## Packaging
-
-The repository excludes the 3D assets, game libraries and compiled DLL. If you have the 48 authorized Unity bundles, pass the directory containing the character subfolders to the packaging script.
-
-```sh
-python3 package_mod.py /path/to/bundles
-```
-
-The script writes and verifies the player ZIP in `dist/`. The dependency metadata declares CommonLib 4.x. The assembly reference uses version 3.0.6 from the original build. Test loading with your installed version. Offline checks do not start SPT or validate live animations.
-
-## License
-
-The MIT license applies to the original code. See [third-party notices](THIRD_PARTY.md) for asset attribution and redistribution considerations.
+Package BepInEx and SPT_Runtime from staging. The root geometry scripts are retained for the 1.4.1 mesh work. No additional mesh processing is needed. The test harness simulates Unity and voice playback. See docs/INSTALL.md for manual checks. This release adds PMC selection and AI playback. Uma Elite Bosses 1.0.6 supplies the AI profiles separately.
