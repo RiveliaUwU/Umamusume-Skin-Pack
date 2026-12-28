@@ -8,7 +8,7 @@ using BepInEx;
 using BepInEx.Configuration;
 using BepInEx.Unity.IL2CPP;
 
-namespace UmaVoices {
+namespace UmaSkinAudio {
 internal static class Plugin {
  internal static Action<string> Log=Console.WriteLine;
  internal static ConfigEntry<bool> enable;
@@ -21,10 +21,13 @@ internal static class Plugin {
    enable=host.Config.Bind("Audio","Enabled",true,new ConfigDescription("Use Uma voices for matching players and bots.",null));
    volume=host.Config.Bind("Audio","Volume",85,new ConfigDescription("Voice volume in percent.",new AcceptableValueRange<int>(0,100)));
    Bank.Load(Path.Combine(Path.GetDirectoryName(typeof(Plugin).Assembly.Location),"Voices"));
+#if !MOCK
+   try{MenuAudio.Install();}catch(Exception e){Log("Menu hook unavailable "+e.GetBaseException());}
+#endif
    typeof(BasePlugin).GetMethods(BindingFlags.Instance|BindingFlags.Public|BindingFlags.NonPublic)
      .First(x=>x.Name=="AddComponent"&&x.IsGenericMethodDefinition&&x.GetParameters().Length==0)
      .MakeGenericMethod(typeof(Driver)).Invoke(host,null);
-   Log("Loaded "+Bank.all.Count+" voices. F9 in raid cycles samples.");
+   Log("Loaded "+Bank.all.Count+" voices. F2 cycles samples in menu or raid.");
   }catch(Exception e){Log("Startup failed "+e.GetBaseException());}
  }
 }

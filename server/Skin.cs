@@ -8,7 +8,7 @@ public class ServerMain(WTTServerCommonLib.WTTServerCommonLib common):IOnLoad {
  public async Task OnLoadAsync(CancellationToken cancellationToken){
   await Register("CustomHeadService","CreateCustomHeads","db/CustomHeads",cancellationToken);
   await Register("CustomClothingService","CreateCustomClothing","db/CustomClothing",cancellationToken);
-  Console.WriteLine("[ModUmamusumeSkin] 1.4.2 heads and clothing registered");
+  Console.WriteLine("[ModUmamusumeSkin] 1.4.7 heads and clothing registered");
  }
  async Task Register(string property,string method,string path,CancellationToken ct){
   var service=common.GetType().GetProperty(property)?.GetValue(common)??throw new MissingMemberException(property);

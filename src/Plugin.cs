@@ -11,11 +11,11 @@ using Obj=UnityEngine.Object;
 using SMR=UnityEngine.SkinnedMeshRenderer;
 namespace UmaDualRig;
 
-[BepInPlugin("rivalia.umamusumeskin","Umamusume Skin Pack","1.4.2")]
+[BepInPlugin("rivalia.umamusumeskin","Umamusume Skin Pack","1.4.7")]
 public sealed class Plugin:BasePlugin {
     internal static Action<string> LogLine=Console.WriteLine;
     public override void Load(){
-        UmaVoices.Plugin.Init(this);
+        UmaSkinAudio.Plugin.Init(this);
         try{
             var log=typeof(BasePlugin).GetProperty("Log")?.GetValue(this);
             if(log!=null)LogLine=s=>log.GetType().GetMethod("LogInfo",new[]{typeof(object)})?.Invoke(log,new object[]{"[UmaDualRig] "+s});

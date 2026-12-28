@@ -1,3 +1,4 @@
+using Path=System.IO.Path;
 using SPTarkov.Server.Core.Models.Spt.Tables;
 using SPTarkov.DI.Annotations;
 using SPTarkov.Server.Core.DI;
@@ -12,7 +13,7 @@ public class Metadata : IModMetadata {
  public string Name {get;init;}="ModUmamusumeSkin";
  public string Author {get;init;}="Rivalia";
  public List<string>? Contributors {get;init;}
- public SemanticVersioning.Version Version {get;init;}=new("1.4.2");
+ public SemanticVersioning.Version Version {get;init;}=new("1.4.7");
  public SemanticVersioning.Range SptVersion {get;init;}=new("~5.0.0");
  public bool HasPrepatcher {get;init;}
  public List<string>? Incompatibilities {get;init;}
@@ -37,23 +38,30 @@ public class Menu(TemplateTable templates, LocaleTable locales):IOnLoad {
   ["75a11a000000000000001034"]="UMA - Inari One",
  };
  public Task OnLoadAsync(CancellationToken cancellationToken){
-  var native=templates.Customization.Values.FirstOrDefault(x=>x.Parent==Parent &&
+  var native=templates.Customization.Values.Where(x=>x.Parent==Parent &&
    !Voices.ContainsKey(x.Id.ToString()) && x.Properties!=null && !string.IsNullOrEmpty(x.Properties.Name) &&
-   x.Properties.Side?.Any(s=>s=="Usec"||s=="Bear")==true);
+   x.Properties.Side?.Any(s=>s=="Usec"||s=="Bear")==true)
+   .OrderByDescending(x=>x.Properties!.Name!.StartsWith("Usec",StringComparison.OrdinalIgnoreCase) ||
+                        x.Properties.Name.StartsWith("Bear",StringComparison.OrdinalIgnoreCase)).FirstOrDefault();
   if(native==null){
    Console.WriteLine("[UmaVoices] No PMC voice template found. Native voices unchanged.");
    return Task.CompletedTask;
   }
+  // The local client uses a real PMC bank for sounds outside the custom speech hook.
+  try {
+   var path=Path.Combine(Path.GetDirectoryName(typeof(Menu).Assembly.Location)!,"native-voice.txt");
+   File.WriteAllText(path,native.Properties!.Name);
+  } catch(Exception e){Console.WriteLine("[UmaVoices] Native fallback unavailable "+e.Message);}
   foreach(var (id,title) in Voices){
    MongoId key=id;
    if(templates.Customization.TryGetValue(key,out var existing)&&existing.Name!=title)
     throw new InvalidOperationException("Voice ID already in use: "+id);
-   // Keep a valid built-in sound bank for audio outside the speech hook.
+   // Keep one distinct key per voice in the UI. The client maps resource lookups to the fallback.
    templates.Customization[key]=new CustomizationItem {
     Id=key,Name=title,Parent=Parent,Type="Item",
     Properties=new CustomizationProperties{
      Name=title,ShortName=title,Description=title,Side=["Usec","Bear"],
-     Prefab=native.Properties.Prefab??new PrefabOrName(native.Properties.Name),AvailableAsDefault=true
+     Prefab=new PrefabOrName(title),AvailableAsDefault=true
     }
    };
    if(!templates.Character.Contains(id))templates.Character.Add(id);

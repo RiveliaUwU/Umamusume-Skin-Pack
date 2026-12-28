@@ -4,7 +4,7 @@ using System.Reflection;
 using System.Linq;
 using UnityEngine;
 using BepInEx;
-namespace UmaVoices {
+namespace UmaSkinAudio {
 public sealed class Driver:MonoBehaviour {
  public Driver(IntPtr ptr):base(ptr){}
  const BindingFlags Flags=BindingFlags.Public|BindingFlags.Instance|BindingFlags.Static|BindingFlags.FlattenHierarchy;
@@ -86,7 +86,7 @@ public sealed class Driver:MonoBehaviour {
   hooks[t]=false;
   try{
    var h=Type.GetType("HarmonyLib.Harmony, 0Harmony",true);
-   if(harmony==null)harmony=Activator.CreateInstance(h,new object[]{"rivalia.umavoices"});
+   if(harmony==null)harmony=Activator.CreateInstance(h,new object[]{"rivalia.umamusumeskin.speech"});
    var hm=h.Assembly.GetType("HarmonyLib.HarmonyMethod",true);
    var patch=h.GetMethods().First(m=>m.Name=="Patch"&&!m.IsStatic&&m.GetParameters().Length>=3&&m.GetParameters()[1].ParameterType==hm);
    foreach(var target in t.GetMethods(BindingFlags.Instance|BindingFlags.Public|BindingFlags.NonPublic)){
@@ -122,6 +122,9 @@ public sealed class Driver:MonoBehaviour {
   if(slot==null)slot=Type.GetType("Comfort.Common.Singleton\u00601, Comfort",true).MakeGenericType(Type.GetType("EFT.GameWorld, Assembly-CSharp",true));
   var w=Get(slot,"Instance");main=Get(w,"MainPlayer");
   if(main==null){actors.Clear();return;}
+#if !MOCK
+  if(RaidAudio.Active)return;
+#endif
   var fresh=new Dictionary<string,Actor>();
   try{Register(main,fresh);}catch(Exception e){Once("PMC: "+e.GetBaseException().Message);}
   object list=Get(w,"AllAlivePlayersList");
@@ -140,11 +143,17 @@ public sealed class Driver:MonoBehaviour {
  public void Update(){
   thread=Environment.CurrentManagedThreadId;var now=Time.realtimeSinceStartup;
   if(now>=next){next=now+1.5f;try{Scan();}catch(Exception e){actors.Clear();Once("Scan: "+e.GetBaseException().Message);}}
-  if(main==null||!Plugin.enable.Value||now<previewTime)return;
+  if(now<previewTime)return;
   try{
-   if(UnityInput.Current==null||!UnityInput.Current.GetKeyDown((KeyCode)290))return;
-   var p=(Vector3)Get(main,"Position");var b=Bank.all[preview%Bank.all.Count];
+   if(UnityInput.Current==null||!UnityInput.Current.GetKeyDown(KeyCode.F2))return;
+   if(!Plugin.enable.Value||Plugin.volume.Value<=0){Plugin.Log("F2 disabled by Audio settings");return;}
+   var b=Bank.all[preview%Bank.all.Count];
+#if !MOCK
+   MenuAudio.Test(b);previewTime=now+.25f;
+#else
+   var p=(Vector3)Get(main,"Position");
    previewTime=now+Sound.Play(b,"preview",new Vector3(p.x,p.y+1.55f,p.z),Plugin.volume.Value*.01f);
+#endif
    preview++;Plugin.Log("Preview "+b.id+" "+b.name);
   }catch(Exception e){Once("Preview error: "+e.GetBaseException().Message);}
  }
