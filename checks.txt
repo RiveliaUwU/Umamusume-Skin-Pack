@@ -1,0 +1,50 @@
+Loaded SPT server assembly 5.0.0.0
+PASS 12 heads, 48 parts, 24 offers, 11 voices, repeat load
+Loaded SPT server assembly 5.0.1.0
+PASS 12 heads, 48 parts, 24 offers, 11 voices, repeat load
+staygold_upper unchanged wrists and hand paths
+daiwascarlet_upper unchanged wrists and hand paths
+goldship_upper unchanged wrists and hand paths
+naritabrian_upper unchanged wrists and hand paths
+symbolirudolf_upper unchanged wrists and hand paths
+tamamocross_upper unchanged wrists and hand paths
+agnestachyon_upper unchanged wrists and hand paths
+hishiamazon_upper unchanged wrists and hand paths
+inarione_upper unchanged wrists and hand paths
+oguricap_upper unchanged wrists and hand paths
+tmoperao_upper unchanged wrists and hand paths
+tokaiteio_upper unchanged wrists and hand paths
+PASS helmet, 160 simulated arm poses, armor + rig, stable scans, backpack, non-UMA, hands, removal and cleanup
+PASS rigid helmet restored
+PASS two voice owners, sound range, release
+Straight walk 24Hz hair 10.66 tail 25.43
+Straight walk 60Hz hair 10.73 tail 25.47
+Straight walk 144Hz hair 10.68 tail 25.65
+24/60/144Hz motion, blink, armor, teleport OK
+11 raid voice swaps and native resets OK
+1079 samples, voice banks, preview, fallback OK
+
+RC2 tests
+Vest fit active: body_armor (1)
+Vest fit active: chest_rig (4)
+Backpack fit active: backpack (2)
+Helmet fit active: helmet_1 (8)
+PASS helmet, 160 simulated arm poses, armor + rig, stable scans, backpack, non-UMA, hands, removal and cleanup
+PASS rigid helmet restored
+UMA Headwear slot: 6B47
+PASS Headwear slot generic name, removal, soft hat
+PASS two voice owners, sound range, release
+
+RC3 neutral mesh and non-helmet channels
+agnestachyon_head OK
+daiwascarlet_head OK
+goldship_head OK
+hishiamazon_head OK
+inarione_head OK
+naritabrian_head OK
+oguricap_head OK
+staygold_head OK
+symbolirudolf_head OK
+tamamocross_head OK
+tmoperao_head OK
+tokaiteio_head OK

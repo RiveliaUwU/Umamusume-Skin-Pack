@@ -4,7 +4,7 @@ The MIT license covers the original source code and accompanying documentation i
 
 - Cygames created Umamusume: Pretty Derby and its characters.
 - Battlestate Games created Escape from Tarkov.
-- SPT provides the server framework. WTT CommonLib provides the services used to register heads and clothing. Neither dependency is bundled.
+- SPT provides the server framework. This version registers heads and clothing directly with SPT. WTT CommonLib is no longer required.
 - The separate test pack uses adapted character models and textures. Their creators, original download pages, license terms and permissions for modified redistribution still need verification. The source repository excludes these assets.
 
 Before distributing any player archive, document the author, source URL, applicable terms, permission to adapt and redistribute, and required credits for each asset. Include the relevant license files with the release. A credit alone is not a redistribution license.

@@ -1,0 +1,146 @@
+{
+  "7500ed2c69f5b2cbabcde9f7": {
+    "path": "oguricap/heads/oguricap_head.bundle",
+    "addHeadToPlayer": true,
+    "side": [
+      "Bear",
+      "Usec"
+    ],
+    "locales": {
+      "en": "Oguri Cap - Head",
+      "fr": "Oguri Cap - Tête"
+    }
+  },
+  "173839ae0fa3251d33482fac": {
+    "path": "agnestachyon/heads/agnestachyon_head.bundle",
+    "addHeadToPlayer": true,
+    "side": [
+      "Bear",
+      "Usec"
+    ],
+    "locales": {
+      "en": "Agnes Tachyon - Head",
+      "fr": "Agnes Tachyon - Tête"
+    }
+  },
+  "1fc3c98d23fcac2a6dc8754f": {
+    "path": "daiwascarlet/heads/daiwascarlet_head.bundle",
+    "addHeadToPlayer": true,
+    "side": [
+      "Bear",
+      "Usec"
+    ],
+    "locales": {
+      "en": "Daiwa Scarlet - Head",
+      "fr": "Daiwa Scarlet - Tête"
+    }
+  },
+  "b67fe0de3d494f9b33cd8944": {
+    "path": "hishiamazon/heads/hishiamazon_head.bundle",
+    "addHeadToPlayer": true,
+    "side": [
+      "Bear",
+      "Usec"
+    ],
+    "locales": {
+      "en": "Hishi Amazon - Head",
+      "fr": "Hishi Amazon - Tête"
+    }
+  },
+  "ec4c4f79fcef1fe876e90450": {
+    "path": "naritabrian/heads/naritabrian_head.bundle",
+    "addHeadToPlayer": true,
+    "side": [
+      "Bear",
+      "Usec"
+    ],
+    "locales": {
+      "en": "Narita Brian - Head",
+      "fr": "Narita Brian - Tête"
+    }
+  },
+  "682d9af2bf78e98dc216fa55": {
+    "path": "symbolirudolf/heads/symbolirudolf_head.bundle",
+    "addHeadToPlayer": true,
+    "side": [
+      "Bear",
+      "Usec"
+    ],
+    "locales": {
+      "en": "Symboli Rudolf - Head",
+      "fr": "Symboli Rudolf - Tête"
+    }
+  },
+  "cbd7ab41438eab595ceb18af": {
+    "path": "tamamocross/heads/tamamocross_head.bundle",
+    "addHeadToPlayer": true,
+    "side": [
+      "Bear",
+      "Usec"
+    ],
+    "locales": {
+      "en": "Tamamo Cross - Head",
+      "fr": "Tamamo Cross - Tête"
+    }
+  },
+  "edc9e8ca9b3fa4df1ad04729": {
+    "path": "tmoperao/heads/tmoperao_head.bundle",
+    "addHeadToPlayer": true,
+    "side": [
+      "Bear",
+      "Usec"
+    ],
+    "locales": {
+      "en": "T.M. Opera O - Head",
+      "fr": "T.M. Opera O - Tête"
+    }
+  },
+  "0929b08a16d5320e318e4f0f": {
+    "path": "tokaiteio/heads/tokaiteio_head.bundle",
+    "addHeadToPlayer": true,
+    "side": [
+      "Bear",
+      "Usec"
+    ],
+    "locales": {
+      "en": "Tokai Teio - Head",
+      "fr": "Tokai Teio - Tête"
+    }
+  },
+  "ecf19b0014e40f3e6a608097": {
+    "path": "inarione/heads/inarione_head.bundle",
+    "addHeadToPlayer": true,
+    "side": [
+      "Bear",
+      "Usec"
+    ],
+    "locales": {
+      "en": "Inari One - Head",
+      "fr": "Inari One - Tête"
+    }
+  },
+  "0875e2157bb9c70ce7d53c4d": {
+    "path": "goldship/heads/goldship_head.bundle",
+    "addHeadToPlayer": true,
+    "side": [
+      "Bear",
+      "Usec"
+    ],
+    "locales": {
+      "en": "Gold Ship - Head",
+      "fr": "Gold Ship - Tête"
+    }
+  },
+  "3a0ebb58e92ce2da44e392a6": {
+    "path": "staygold/heads/staygold_head.bundle",
+    "addHeadToPlayer": true,
+    "side": [
+      "Bear",
+      "Usec"
+    ],
+    "locales": {
+      "en": "Stay Gold - Head",
+      "fr": "Stay Gold - Tête"
+    }
+  }
+}
